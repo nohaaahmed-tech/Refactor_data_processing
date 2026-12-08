@@ -1,0 +1,5 @@
+PS D:\project\Track AI> & 'C:\Users\elpro\AppData\Local\Python\pythoncore-3.14-64\python.exe' '"d:/project/Track AI/process_users.py"'
+Processing Even ID
+Processing Odd ID
+Invalid ID forma
+Processing Even ID
