@@ -1,5 +1,6 @@
-PS D:\project\Track AI> & 'C:\Users\elpro\AppData\Local\Python\pythoncore-3.14-64\python.exe' '"d:/project/Track AI/process_users.py"'
-Processing Even ID
-Processing Odd ID
-Invalid ID forma
-Processing Even ID
+PS D:\Microsoft VS Code> & 'C:\Users\elpro\AppData\Local\Python\pythoncore-3.14-64\python.exe' '"d:/project/Track AI/Refactor_data_processing/process_users.py"'
+Current ID: 102 Processing Even ID
+Current ID: 105 Processing Odd ID
+Current ID: N/A Invalid ID format
+Current ID: 108 Processing Even ID
+PS D:\Microsoft VS Code> 
